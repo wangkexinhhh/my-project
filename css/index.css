@@ -1,0 +1,218 @@
+.wrapper {
+  margin: 50px auto;
+  width: 2100px;
+}
+
+/* 顶部 */
+.top .wrapper{
+  padding-left: 40px;
+  padding-right:40px;
+  /* background-color: pink; */
+  width: 2100px;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top h2{
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 80px;
+}
+
+.top ul{
+  display: flex;
+  padding-top: 20px;
+}
+
+.top li .iconfont{
+  margin-right: 30px;
+  font-size: 30px;
+}
+
+/* 头像 */
+.user img{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+
+/* 功能块 */
+.banner .wrapper {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: orange; */
+  padding-left: 40px;
+  padding-right:40px;
+}
+/* 新建 */
+
+/* 下拉按钮容器 */
+        .dropdown {
+            position: relative;
+            width: 600px;
+            height: 100px;
+        }
+        /* 下拉按钮样式 */
+        .dropbtn {
+            width: 600px;
+            height: 100px;
+            background-color: #fff;
+            color: #333;
+            padding: 12px 16px;
+            font-size: 20px;
+            border: 1px solid #646a73;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 4px;
+        }
+        .dropbtn:hover {
+          background-color: #f1f1f1;
+        }
+
+        .dropbtn .pic .iconfont {
+            font-size: 45px;
+            margin-right: 15px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .dropbtn .text {
+            flex: 1;
+            text-align: left;
+        }
+        .dropbtn h3 {
+          padding-bottom:10px;
+          font-size: 23px;
+          font-weight: 700;
+        }
+        .dropbtn p {
+          color: #646a73;
+        }
+
+        .dropbtn .arrow {
+            font-size: 12px;
+            color: #646a73;
+            transition: transform 0.3s ease;
+        }
+
+        /* 下拉内容容器，默认隐藏 */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            width: 100%;
+            box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        /* 下拉菜单项样式 */
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            display: block;
+            display: flex;
+            align-items: center;
+            font-size: 23px;
+        }
+
+        .dropdown-content a .iconfont {
+            font-size: 35px;
+            margin-right: 15px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .icon-xinjian {
+          color: #5083fb;
+        }
+        .icon-wenjian {
+          color: #336df4;
+        }
+        .icon-biaoge {
+          color: #35bd4b;
+        }
+        .icon-huandengpian5 {
+          color: #ed6d0c;
+        }
+        .icon-duoweibiaoge-3 {
+          color: #8046f3;
+        }
+        .icon-wenjuan {
+          color: #ffd448;
+        }
+        .icon-siweibiji {
+          color: #25b0e7;
+        }
+        .icon-wendang-qitaleixing {
+          color: #10a893;
+        }
+        .icon-wenjianjia {
+          color: #ffc60a;
+        }
+        .icon-huabi {
+          color: #35bd4b;
+        }
+        .icon-siweidaotu {
+          color: #25b0e7;
+        }
+        .icon-gongzuoliuchengtu {
+          color: #ff811a;
+        }
+        /* 上传 */
+        .icon-shangchuan {
+          color: #ed6d0c;
+        }
+        .icon-shangchuanwenjian {
+          color: #ff9d4c;
+        }
+        .icon-wenjianshangchuan {
+          color: #ffc60a;
+        }
+        .icon-daoruweizaixianwendang {
+          color: #5b65f5;
+        }
+
+
+        
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* 文件夹样式 */
+        .dropdown-content .wenjianjia {
+          border: 1px solid #999;
+          border-left: none;
+          border-right: none;
+        }
+
+        /* 文档应用样式 */
+        .dropdown-content .group-title {
+            color: #999;
+            padding: 8px 16px;
+            font-size: 25px;
+            margin-top: 8px;
+        }
+        
+        /* 更多类型项样式 */
+        .dropdown-content .more-type {
+            justify-content: space-between;
+        }
+
+        .dropdown-content .more-type .arrow{
+            font-size: 12px;
+            color: #646a73;
+
+        }
+
+        /* 鼠标悬停显示下拉内容 */
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown:hover .dropbtn .arrow {
+            transform: rotate(180deg);
+        }
+
